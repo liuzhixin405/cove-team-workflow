@@ -1,0 +1,14 @@
+{
+  "name": "team-workflow",
+  "description": "团队开发流程插件",
+  "owner": {
+    "name": "Victor Liu"
+  },
+  "plugins": [
+    {
+      "name": "team-workflow",
+      "source": "./",
+      "description": "按任务组合步骤、角色与多智能体的开发流程"
+    }
+  ]
+}

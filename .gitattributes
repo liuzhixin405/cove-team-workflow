@@ -1,0 +1,5 @@
+# 技能里的 bash 代码块可能被宿主原样存成脚本执行，行尾必须是 LF，
+# 即使在 core.autocrlf=true 的 Windows 克隆里也一样。
+*.md   text eol=lf
+*.py   text eol=lf
+*.json text eol=lf

@@ -1,0 +1,6 @@
+{
+  "name": "team-workflow",
+  "version": "0.1.0",
+  "description": "按任务组合步骤、角色与多智能体的开发流程（只含技能，不含可执行内容）",
+  "skills": ["team-workflow", "team-setup"]
+}

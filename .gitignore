@@ -1,0 +1,7 @@
+# Runtime and diagnostic logs
+*.log
+logs/
+
+# Local-only documents and workspace files
+.local/
+
